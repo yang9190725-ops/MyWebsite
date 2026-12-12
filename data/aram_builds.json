@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "patch": "16.24",
   "champions": [
     {
@@ -1207,16 +1207,16 @@
           "name_cn": "术士果汁盒"
         },
         {
-          "name": "将他们放倒倒倒",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/02352f66caf65576.png",
-          "tier": "Silver",
-          "name_cn": "将他们放倒倒倒"
-        },
-        {
           "name": "坦克引擎",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Tank_Engine_Large.png",
           "tier": "Silver",
           "name_cn": "坦克引擎"
+        },
+        {
+          "name": "将他们放倒倒倒",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/02352f66caf65576.png",
+          "tier": "Silver",
+          "name_cn": "将他们放倒倒倒"
         },
         {
           "name": "歌利亚巨人",
@@ -1773,10 +1773,10 @@
           "name_cn": "生机迸发"
         },
         {
-          "name": "活力焕发",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/RabbleRousing_large.png",
+          "name": "巨像的勇气",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CourageOfTheColossus_large.png",
           "tier": "Silver",
-          "name_cn": "活力焕发"
+          "name_cn": "巨像的勇气"
         }
       ]
     },
@@ -2002,16 +2002,16 @@
           "name_cn": "星界躯体"
         },
         {
-          "name": "钢化你心",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Quest_SteelYourHeart_large.png",
-          "tier": "Silver",
-          "name_cn": "钢化你心"
-        },
-        {
           "name": "虚幻武器",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EtherealWeapon_large.png",
           "tier": "Silver",
           "name_cn": "虚幻武器"
+        },
+        {
+          "name": "钢化你心",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Quest_SteelYourHeart_large.png",
+          "tier": "Silver",
+          "name_cn": "钢化你心"
         },
         {
           "name": "装甲冲击",
@@ -4114,10 +4114,10 @@
           "name_cn": "钢化你心"
         },
         {
-          "name": "回响施放",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Prismatic.png",
-          "tier": "Prismatic",
-          "name_cn": "回响施放"
+          "name": "终极循环往复",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Zealot_large.png",
+          "tier": "Silver",
+          "name_cn": "终极循环往复"
         }
       ]
     },
@@ -5723,16 +5723,16 @@
           "name_cn": "屹立不倒"
         },
         {
-          "name": "小小的额外帮助",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-          "tier": "Silver",
-          "name_cn": "小小的额外帮助"
-        },
-        {
           "name": "虚幻武器",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EtherealWeapon_large.png",
           "tier": "Silver",
           "name_cn": "虚幻武器"
+        },
+        {
+          "name": "小小的额外帮助",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+          "tier": "Silver",
+          "name_cn": "小小的额外帮助"
         },
         {
           "name": "灵魂虹吸",
@@ -7409,16 +7409,16 @@
           "name_cn": "星界躯体"
         },
         {
-          "name": "屹立不倒",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/dd999552367027e8.png",
-          "tier": "Silver",
-          "name_cn": "屹立不倒"
-        },
-        {
           "name": "质变：棱彩阶",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/TransmutePrismatic_large.png",
           "tier": "Prismatic",
           "name_cn": "质变：棱彩阶"
+        },
+        {
+          "name": "屹立不倒",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/dd999552367027e8.png",
+          "tier": "Silver",
+          "name_cn": "屹立不倒"
         },
         {
           "name": "无尽大杀四方",
@@ -7635,16 +7635,16 @@
           "name_cn": "灵魂虹吸"
         },
         {
-          "name": "暴击律动",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CriticalRhythm_large.png",
-          "tier": "Silver",
-          "name_cn": "暴击律动"
-        },
-        {
           "name": "双刀流",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/DualWield_large.png",
           "tier": "Silver",
           "name_cn": "双刀流"
+        },
+        {
+          "name": "暴击律动",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CriticalRhythm_large.png",
+          "tier": "Silver",
+          "name_cn": "暴击律动"
         },
         {
           "name": "灵巧",
@@ -9934,16 +9934,16 @@
           "name_cn": "强化!"
         },
         {
-          "name": "连锁反应",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-          "tier": "Silver",
-          "name_cn": "珠光手镯"
-        },
-        {
           "name": "罪恶快感！",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
           "tier": "Silver",
           "name_cn": "罪恶快感！"
+        },
+        {
+          "name": "连锁反应",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+          "tier": "Silver",
+          "name_cn": "珠光手镯"
         },
         {
           "name": "虹吸",
@@ -10533,16 +10533,16 @@
           "name_cn": "灵魂虹吸"
         },
         {
-          "name": "升级：无尽之刃",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeIE_large.png",
-          "tier": "Silver",
-          "name_cn": "升级：无尽之刃"
-        },
-        {
           "name": "更万用的瞄准镜",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopierWeapons_large.png",
           "tier": "Silver",
           "name_cn": "更万用的瞄准镜"
+        },
+        {
+          "name": "升级：无尽之刃",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeIE_large.png",
+          "tier": "Silver",
+          "name_cn": "升级：无尽之刃"
         },
         {
           "name": "屹立不倒",
@@ -10828,16 +10828,16 @@
           "name_cn": "万用瞄准镜"
         },
         {
-          "name": "仁慈打击",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-          "tier": "Silver",
-          "name_cn": "仁慈打击"
-        },
-        {
           "name": "暴击律动",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CriticalRhythm_large.png",
           "tier": "Silver",
           "name_cn": "暴击律动"
+        },
+        {
+          "name": "仁慈打击",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+          "tier": "Silver",
+          "name_cn": "仁慈打击"
         },
         {
           "name": "大力",
@@ -11450,16 +11450,16 @@
           "name_cn": "杀戮时间到了"
         },
         {
-          "name": "小蜜蜂！！！",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
-          "tier": "Silver",
-          "name_cn": "小蜜蜂！！！"
-        },
-        {
           "name": "回响施放",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Prismatic.png",
           "tier": "Prismatic",
           "name_cn": "回响施放"
+        },
+        {
+          "name": "小蜜蜂！！！",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
+          "tier": "Silver",
+          "name_cn": "小蜜蜂！！！"
         },
         {
           "name": "巫师式思考",
@@ -11729,10 +11729,10 @@
           "name_cn": "巫妖大脑"
         },
         {
-          "name": "循环往复",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Recursion_large.png",
+          "name": "钢化你心",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Quest_SteelYourHeart_large.png",
           "tier": "Silver",
-          "name_cn": "循环往复"
+          "name_cn": "钢化你心"
         }
       ]
     },
@@ -13316,16 +13316,16 @@
           "name_cn": "秘术冲拳"
         },
         {
-          "name": "物法皆修",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/MasterOfDuality_large.png",
-          "tier": "Silver",
-          "name_cn": "物法皆修"
-        },
-        {
           "name": "术士果汁盒",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/WarlockJuicebox_large.png",
           "tier": "Silver",
           "name_cn": "术士果汁盒"
+        },
+        {
+          "name": "物法皆修",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/MasterOfDuality_large.png",
+          "tier": "Silver",
+          "name_cn": "物法皆修"
         },
         {
           "name": "狂热者",
@@ -13705,16 +13705,16 @@
           "name_cn": "超凡邪恶"
         },
         {
-          "name": "珠光护手",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
-          "tier": "Silver",
-          "name_cn": "珠光护手"
-        },
-        {
           "name": "升级：风暴狂涌",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeHubris_large.png",
           "tier": "Silver",
           "name_cn": "升级：风暴狂涌"
+        },
+        {
+          "name": "珠光护手",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
+          "tier": "Silver",
+          "name_cn": "珠光护手"
         }
       ]
     },
@@ -15229,16 +15229,16 @@
           "name_cn": "强化!"
         },
         {
-          "name": "重型",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
-          "tier": "Silver",
-          "name_cn": "强化!"
-        },
-        {
           "name": "装甲冲击",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
           "tier": "Silver",
           "name_cn": "装甲冲击"
+        },
+        {
+          "name": "终极九头蛇",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
+          "tier": "Silver",
+          "name_cn": "终极九头蛇"
         }
       ]
     },
@@ -16502,16 +16502,16 @@
           "name_cn": "术士果汁盒"
         },
         {
-          "name": "小蜜蜂！！！",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
-          "tier": "Silver",
-          "name_cn": "小蜜蜂！！！"
-        },
-        {
           "name": "循环往复",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Recursion_large.png",
           "tier": "Silver",
           "name_cn": "循环往复"
+        },
+        {
+          "name": "小蜜蜂！！！",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
+          "tier": "Silver",
+          "name_cn": "小蜜蜂！！！"
         },
         {
           "name": "双生火焰",
@@ -16647,10 +16647,10 @@
           "name_cn": "鼓声暴起 低音轰鸣"
         },
         {
-          "name": "灵魂乐流",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+          "name": "强化!",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
           "tier": "Silver",
-          "name_cn": "小小的额外帮助"
+          "name_cn": "强化!"
         }
       ]
     },
@@ -17506,16 +17506,16 @@
           "name_cn": "循环往复"
         },
         {
-          "name": "罪恶快感！",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
-          "tier": "Silver",
-          "name_cn": "罪恶快感！"
-        },
-        {
           "name": "命运之武器",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/22e777fb39a79261.png",
           "tier": "Silver",
           "name_cn": "命运之武器"
+        },
+        {
+          "name": "罪恶快感！",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
+          "tier": "Silver",
+          "name_cn": "罪恶快感！"
         },
         {
           "name": "质变：棱彩阶",
@@ -18551,16 +18551,16 @@
           "name_cn": "灵魂乐流"
         },
         {
-          "name": "深红钴蓝闪光",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-          "tier": "Silver",
-          "name_cn": "灵魂乐流"
-        },
-        {
           "name": "强化!",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
           "tier": "Silver",
           "name_cn": "强化!"
+        },
+        {
+          "name": "深红钴蓝闪光",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+          "tier": "Silver",
+          "name_cn": "灵魂乐流"
         }
       ]
     },
@@ -18893,16 +18893,16 @@
           "name_cn": "循环往复"
         },
         {
-          "name": "巫师式思考",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/WitchfulThinking_large.png",
-          "tier": "Silver",
-          "name_cn": "巫师式思考"
-        },
-        {
           "name": "三重射击",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Prismatic.png",
           "tier": "Prismatic",
           "name_cn": "三重射击"
+        },
+        {
+          "name": "巫师式思考",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/WitchfulThinking_large.png",
+          "tier": "Silver",
+          "name_cn": "巫师式思考"
         },
         {
           "name": "尤里卡",
@@ -19546,16 +19546,16 @@
           "name_cn": "术士果汁盒"
         },
         {
-          "name": "升级：中娅",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
-          "tier": "Silver",
-          "name_cn": "升级：中娅"
-        },
-        {
           "name": "珠光护手",
           "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
           "tier": "Silver",
           "name_cn": "珠光护手"
+        },
+        {
+          "name": "升级：中娅",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
+          "tier": "Silver",
+          "name_cn": "升级：中娅"
         },
         {
           "name": "终极不可阻挡",
@@ -21508,10 +21508,10 @@
           "name_cn": "深红钴蓝闪光"
         },
         {
-          "name": "循环往复",
-          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Recursion_large.png",
+          "name": "鼓声暴起 低音轰鸣",
+          "image_url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ab977e3177569cce.png",
           "tier": "Silver",
-          "name_cn": "循环往复"
+          "name_cn": "鼓声暴起 低音轰鸣"
         }
       ]
     },
